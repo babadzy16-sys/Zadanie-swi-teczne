@@ -4,7 +4,7 @@
         string ozdoby = "*-@#+";
         string prezenty = "#@*+";
 
-        Console.Write("Podaj liczbe poziomow: ");
+        Console.Write("Podaj liczbe poziomow od 3 do 15: ");
         int n = int.Parse(Console.ReadLine());
 
         if (n < 3)
