@@ -1,4 +1,4 @@
-﻿
+//Margin jest wykorzystany do stworzenia otstempów (nie pamiętam czy było to na lekcji przez to dodaje komentarz) i jest to zmienna która jest wykorzystywana do stworzenia marginesu w zależności od liczby prezentów.﻿
         Random r = new Random();
         string ozdoby = "*-@#+";
         string prezenty = "#@*+";
