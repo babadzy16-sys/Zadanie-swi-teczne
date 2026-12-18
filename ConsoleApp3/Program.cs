@@ -1,3 +1,4 @@
+//[" + prezenty[r.Next(4)] + "] wykorzystane jest do wyboru znaczka prezentu z już istniejącego ciągu znaków ( podobne do ozdoby)
 //Margin jest wykorzystany do stworzenia otstempów (nie pamiętam czy było to na lekcji przez to dodaje komentarz) i jest to zmienna która jest wykorzystywana do stworzenia marginesu w zależności od liczby prezentów.﻿
         Random r = new Random();
         string ozdoby = "*-@#+";
